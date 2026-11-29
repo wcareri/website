@@ -14,34 +14,43 @@
     <meta property="og:type" content="website">
 </head>
 
-<body>
+<body style="display: flex; flex-direction: column; min-height: 100vh; margin: 0;">
 
-<script src="../header.js"></script>
+    <script src="../header.js"></script>
 
-    <div class="content">
-        <h1>What I'm Doing Now</h1>
+<main class="main-content">
+        <article class="post-container">
+            
+            <header class="post-header">
+                <h1 class="post-title">What I Am Doing Now</h1>
+                <hr class="post-divider top-divider">
+                <p class="post-date"><a href="https://www.wcareri.com/about">About ↗</a></p>
+                <hr class="post-divider bottom-divider">
+            </header>
 
-		<hr>
-		<br>
+            <section class="post-body">
+                
+                <p>I’ve started to use social media less, and I typically reserve blog posts for completed projects, so consider this a <a href="https://nownownow.com/about" target="_blank">list</a> of works-in-progress for things outside of my day jobs.</p>
 
-        <p>I’ve started to use social media less, and I typically reserve blog posts for completed projects, so consider this a <a href="https://nownownow.com/about" target="_blank">list</a> of works-in-progress for things outside of my day jobs.</p>
-	   
-        <h2>Longform writing</h2>
+                <h3 class="post-subheader">Longform writing</h3>
 
-        <p>Over the past five years, I have completed the first drafts of two contemporary fiction novels. I am working to complete a second draft of either of these, which has proven to be a challenge.</p>
-	   
-        <h2>Woodworking</h2>
+                <p>Over the past five years, I have completed the first drafts of two contemporary fiction novels. I am working to complete a second draft of either of these, which has proven to be a challenge.</p>
 
-        <p>I have started to build things for around the house, including a bench, rocking chair, and shelving unit for my physical media. I plan to continue trying new projects, greatly reducing purchases at furniture stores or on build-it-yourself kits.</p>
+                <h3 class="post-subheader">Woodworking</h3>
 
-        <br>
-        <br>
-	   
-    <p2>Last updated December 30, 2025</p2>
-       
-    </div>
-	
-<script src="../footer.js"></script>
+                <p>I have started to build things for around the house, including a bench, rocking chair, and shelving unit for my physical media. I plan to continue trying new projects, greatly reducing purchases at furniture stores or on build-it-yourself kits.</p>
+
+                <br><br><p><i>Last updated December 30, 2025</i></p>
+
+            </section>
+
+        </article>
+    </main>
+
+    <script src="../footer.js"></script>
+
+    <script src="../topics.js"></script> 
 
 </body>
+
 </html>

@@ -14,27 +14,40 @@
     <meta property="og:type" content="website">
 </head>
 
-<body>
+<body style="display: flex; flex-direction: column; min-height: 100vh; margin: 0;">
 
-<script src="../header.js"></script>
+    <script src="../header.js"></script>
 
-    <div class="content">
-	
-        <h1>NCC Magazine</h1>
+<main class="main-content">
+        <article class="post-container">
+            
+            <header class="post-header">
+                <h1 class="post-title">NCC Magazine</h1>
+                <hr class="post-divider top-divider">
+                <p class="post-date">Research &bull; 2016</p>
+                <hr class="post-divider bottom-divider">
+            </header>
 
-		<hr>
-		<br>
-	
-		<p>I worked with Northampton Community College to provide research for their <a href="http://northamptoncc.uberflip.com/i/1029560-ncc-magazine-50th-anniversary-edition/0" target="_blank">magazine</a>, showcasing successful alumni from the college’s first 50 years.</p>
-			
-		<img src="../assets/images/portfolio/ncc-mag-1.png" alt="A woman holding a copy of Northampton Magazine." style="width:100%; height:100%;">
+            <section class="post-body">
+
+		        <p>I worked with Northampton Community College to provide research for their <a href="http://northamptoncc.uberflip.com/i/1029560-ncc-magazine-50th-anniversary-edition/0" target="_blank">magazine</a>, showcasing successful alumni from the college’s first 50 years.</p>
 		
-		<br>
-		
-		<img src="../assets/images/portfolio/ncc-mag-2.png" alt="A closed and open spread of Northampton Magazine." style="width:100%; height:100%;">
-		
-	
-<script src="../footer.js"></script>
+                <figure class="post-figure">
+                <img src="https://www.wcareri.com/assets/images/portfolio/ncc-mag-1.png" alt="A woman holding a copy of Northampton Magazine.">
+                </figure>
+
+                <figure class="post-figure">
+                <img src="https://www.wcareri.com/assets/images/portfolio/ncc-mag-2.png" alt="A closed and open spread of Northampton Magazine.">
+                </figure>
+
+            </section>
+        </article>
+    </main>
+
+    <script src="../footer.js"></script>
+
+    <script src="../topics.js"></script> 
 
 </body>
+
 </html>

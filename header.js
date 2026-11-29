@@ -1,21 +1,16 @@
 document.addEventListener('DOMContentLoaded', function() {
     const headerHTML = `
-        <header class="fixed-header">
-            <nav class="header-nav" id="headerNav">
-                <a href="https://wcareri.com">
-                    <img src="https://www.wcareri.com/assets/images/index/logo.png" alt="A Sans-Serif WC typographic logo" class="header-logo">
+        <header class="site-header">
+            <div class="header-container">
+                <a href="https://www.wcareri.com" class="logo-link" rel="home">
+                    <img src="https://www.wcareri.com/assets/images/index/logo.png" alt="A Serif W and C typographic logo" class="logo-image">
                 </a>
-                <div class="hamburger-menu" id="hamburgerMenu">
-                    <div class="bar"></div>
-                    <div class="bar"></div>
-                    <div class="bar"></div>
-                </div>
-                <div class="header-buttons" id="headerButtons">
-                    <a href="https://wcareri.com/portfolio" rel="portfolio">Portfolio</a>
-                    <a href="https://wcareri.com/blog" rel="blog">Blog</a>
-                    <a href="https://wcareri.com/about" rel="about">About</a>
-                </div>
-            </nav>
+                <nav class="nav-links">
+                    <a href="https://www.wcareri.com/portfolio" rel="portfolio">PORTFOLIO</a>
+                    <a href="https://www.wcareri.com/blog" rel="blog">BLOG</a>
+                    <a href="https://www.wcareri.com/about" rel="about">ABOUT</a>
+                </nav>
+            </div>
         </header>
     `;
 
@@ -25,26 +20,5 @@ document.addEventListener('DOMContentLoaded', function() {
         headerPlaceholder.innerHTML = headerHTML;
     } else {
         document.body.insertAdjacentHTML('afterbegin', headerHTML);
-    }
-
-    const hamburgerMenu = document.getElementById('hamburgerMenu');
-    const headerButtons = document.getElementById('headerButtons');
-    const headerNav = document.getElementById('headerNav');
-
-    if (hamburgerMenu && headerButtons && headerNav) {
-        hamburgerMenu.addEventListener('click', function() {
-            headerButtons.classList.toggle('active');
-            hamburgerMenu.classList.toggle('open');
-            headerNav.classList.toggle('menu-open');
-        });
-
-        const headerLinks = headerButtons.querySelectorAll('a');
-        headerLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                headerButtons.classList.remove('active');
-                hamburgerMenu.classList.remove('open');
-                headerNav.classList.remove('menu-open');
-            });
-        });
     }
 });

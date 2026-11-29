@@ -10,231 +10,395 @@
 
     <meta property="og:title" content="William Careri">
     <meta property="og:description" content="Data, Design, & Dialogue">
-    <meta property="og:image" content="https://www.wcareri.com/assets/images/social-preview.png"> <meta property="og:url" content="https://www.wcareri.com/">
+    <meta property="og:image" content="https://www.wcareri.com/assets/images/social-preview.png">
+    <meta property="og:url" content="https://www.wcareri.com/">
     <meta property="og:type" content="website">
 </head>
 
-<body>
-<script src="../header.js"></script>
+<body style="display: flex; flex-direction: column; min-height: 100vh; margin: 0;">
 
-    <div class="content">
-        <h1>Portfolio</h1>
+    <script src="../header.js"></script>
 
-        <hr>
-		<br>
-        <br>
-		
-	<section id="portfolio">
-    <div id="filters">
-        <button data-category="all">All</button>
-        <button data-category="writing">Writing</button>
-        <button data-category="social-media">Social Media</button>
-        <button data-category="data-visualization">Data Visualization</button>
-        <button data-category="public-relations">Public Relations</button>
-        <button data-category="ux-design">UX Design</button>
-        <button data-category="branding">Branding</button>
-    </div>
+    <main class="main-content">
+        <section class="portfolio-container">
+            
+            <header class="post-header">
+                <h1 class="post-title">PORTFOLIO</h1>
+                <hr class="post-divider top-divider">
+                <p class="post-date"><a href="https://www.wcareri.com/portfolio/testimonials">Testimonials ↗</a></p>
+                <hr class="post-divider bottom-divider">
+            </header>
 
-    <ul class="gallery">
+            <div class="portfolio-grid">
 
-    <li class="gallery-item" data-category="data-visualization writing social-media">
-        <a href="https://www.wcareri.com/portfolio/nightingale"><img src="../assets/images/portfolio/nightingale-logo.png" alt="Nightingale"></a>
-        <div class="label">2026</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/nightingale">Nightingale</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/nightingale" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/nightingale-logo.png" alt="Nightingale Digital">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/nightingale" style="text-decoration: none; color: inherit;">Nightingale Digital</a>
+                    </h2>
+                    <p class="portfolio-meta">Editing, Writing &bull; 2026</p>
+                </article>
 
-    <li class="gallery-item" data-category="data-visualization ux-design branding">
-        <a href="https://www.wcareri.com/portfolio/vizdex"><img src="../assets/images/portfolio/vizdex-mockup.png" alt="VizDex"></a>
-        <div class="label">2025</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/vizdex">VizDex</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/vizdex" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/vizdex-mockup.png" alt="VizDex">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/vizdex" style="text-decoration: none; color: inherit;">VizDex</a>
+                    </h2>
+                    <p class="portfolio-meta">Web Design, UX Design, Branding &bull; 2025</p>
+                </article>
 
-    <li class="gallery-item" data-category="data-visualization">
-        <a href="https://www.wcareri.com/portfolio/the-digital-decay-dendrogram"><img src="../assets/images/portfolio/ddd-most-fragile.png" alt="The Digital Decay Dendrogram"></a>
-        <div class="label">2025</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/the-digital-decay-dendrogram">The Digital Decay Dendrogram</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/the-digital-decay-dendrogram" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/ddd-most-fragile.png" alt="The Digital Decay Dendrogram">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/the-digital-decay-dendrogram" style="text-decoration: none; color: inherit;">The Digital Decay Dendrogram</a>
+                    </h2>
+                    <p class="portfolio-meta">Data Visualization &bull; 2025</p>
+                </article>
 
-    <li class="gallery-item" data-category="writing data-visualization">
-        <a href="https://www.wcareri.com/portfolio/bits-and-bytes-dont-leave-bones"><img src="../assets/images/portfolio/bits-bytes-cover.png" alt="Bits and Bytes Don't Leave Bones"></a>
-        <div class="label">2025</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/bits-and-bytes-dont-leave-bones">Bits and Bytes Don't Leave Bones</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/bits-and-bytes-dont-leave-bones" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/bits-bytes-cover.png" alt="Bits and Bytes Don't Leave Bones">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/bits-and-bytes-dont-leave-bones" style="text-decoration: none; color: inherit;">Bits and Bytes Don't Leave Bones</a>
+                    </h2>
+                    <p class="portfolio-meta">Writing, Data Visualization &bull; 2025</p>
+                </article>
 
-    <li class="gallery-item" data-category="writing">
-        <a href="https://www.wcareri.com/portfolio/nightingale-issue-5"><img src="../assets/images/portfolio/nightingale-issue-5-display.png" alt="Nightingale Issue 5: Nature"></a>
-        <div class="label">2024</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/nightingale-issue-5">Nightingale Issue 5: Nature</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/nightingale-issue-5" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/nightingale-issue-5-display.png" alt="Nightingale Issue 5: Nature">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/nightingale-issue-5" style="text-decoration: none; color: inherit;">Nightingale Issue 5: Nature</a>
+                    </h2>
+                    <p class="portfolio-meta">Writing, Editing &bull; 2024</p>
+                </article>
 
-    <li class="gallery-item" data-category="writing data-visualization">
-        <a href="https://www.wcareri.com/portfolio/when-the-data-is-gone"><img src="../assets/images/portfolio/data-is-gone-cover.png" alt="When the Data is Gone"></a>
-        <div class="label">2024</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/when-the-data-is-gone">When the Data is Gone</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/when-the-data-is-gone" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/data-is-gone-cover.png" alt="Nightingale Issue 5: Nature">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/when-the-data-is-gone" style="text-decoration: none; color: inherit;">When the Data is Gone</a>
+                    </h2>
+                    <p class="portfolio-meta">Writing, Data Visualization &bull; 2024</p>
+                </article>
 
-    <li class="gallery-item" data-category="writing">
-        <a href="https://www.wcareri.com/portfolio/trails-of-tales"><img src="../assets/images/portfolio/trails-of-tales-display.png" alt="Trails of Tales"></a>
-        <div class="label">2023</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/trails-of-tales">Trails of Tales</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/trails-of-tales" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/trails-of-tales-display.png" alt="Trails of Tales">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/trails-of-tales" style="text-decoration: none; color: inherit;">Trails of Tales</a>
+                    </h2>
+                    <p class="portfolio-meta">Writing &bull; 2023</p>
+                </article>
 
-    <li class="gallery-item" data-category="data-visualization">
-        <a href="https://www.wcareri.com/portfolio/in-her-own-words"><img src="../assets/images/portfolio/in-her-own-words-cover.png" alt="In Her Own Words"></a>
-        <div class="label">2023</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/in-her-own-words">In Her Own Words</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/in-her-own-words" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/in-her-own-words-cover.png" alt="In Her Own Words">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/in-her-own-words" style="text-decoration: none; color: inherit;">In Her Own Words</a>
+                    </h2>
+                    <p class="portfolio-meta">Data Visualization &bull; 2023</p>
+                </article>
 
-    <li class="gallery-item" data-category="data-visualization">
-        <a href="https://www.wcareri.com/portfolio/um-actually-tcg"><img src="../assets/images/portfolio/um-actually-cover.png" alt="Um, Actually... the Trading Card Game"></a>
-        <div class="label">2023</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/um-actually-tcg">Um, Actually... the Trading Card Game</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/um-actually-tcg" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/um-actually-cover.png" alt="Um, Actually... the Trading Card Game">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/um-actually-tcg" style="text-decoration: none; color: inherit;">Um, Actually... the Trading Card Game</a>
+                    </h2>
+                    <p class="portfolio-meta">Data Visualization &bull; 2023</p>
+                </article>
 
-    <li class="gallery-item" data-category="writing">
-        <a href="https://www.wcareri.com/portfolio/the-women-who-mapped-the-sky"><img src="../assets/images/portfolio/women-mapped-cover.png" alt="The Women Who Mapped the Sky"></a>
-        <div class="label">2023</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/the-women-who-mapped-the-sky">The Women Who Mapped the Sky</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/the-women-who-mapped-the-sky" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/women-mapped-cover.png" alt="The Women Who Mapped the Sky">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/the-women-who-mapped-the-sky" style="text-decoration: none; color: inherit;">The Women Who Mapped the Sky</a>
+                    </h2>
+                    <p class="portfolio-meta">Writing &bull; 2023</p>
+                </article>
 
-    <li class="gallery-item" data-category="ux-design">
-        <a href="https://www.wcareri.com/portfolio/fabletop"><img src="../assets/images/portfolio/fabletop-1.png" alt="Fabletop"></a>
-        <div class="label">2023</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/fabletop">Fabletop</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/fabletop" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/fabletop-1.png" alt="Fabletop">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/fabletop" style="text-decoration: none; color: inherit;">Fabletop</a>
+                    </h2>
+                    <p class="portfolio-meta">UX Design &bull; 2023</p>
+                </article>
 
-    <li class="gallery-item" data-category="writing">
-        <a href="https://www.wcareri.com/portfolio/hachette-v-internet-archive"><img src="../assets/images/portfolio/hachette-cover.png" alt="Hachette v. Internet Archive"></a>
-        <div class="label">2023</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/hachette-v-internet-archive">Hachette v. Internet Archive</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/hachette-v-internet-archive" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/hachette-cover.png" alt="Hachette v. Internet Archive">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/hachette-v-internet-archive" style="text-decoration: none; color: inherit;">Hachette v. Internet Archive</a>
+                    </h2>
+                    <p class="portfolio-meta">Writing &bull; 2023</p>
+                </article>
 
-    <li class="gallery-item" data-category="writing">
-        <a href="https://www.wcareri.com/portfolio/design-warning-for-nuclear-waste"><img src="../assets/images/portfolio/nuclear-waste-cover.png" alt="The Challenge of Designing Nuclear Warning Markers"></a>
-        <div class="label">2023</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/design-warning-for-nuclear-waste">The Challenge of Designing Nuclear Warning Markers</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/design-warning-for-nuclear-waste" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/nuclear-waste-cover.png" alt="The Challenge of Designing Nuclear Warning Markers">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/design-warning-for-nuclear-waste" style="text-decoration: none; color: inherit;">The Challenge of Designing Nuclear Warning Markers</a>
+                    </h2>
+                    <p class="portfolio-meta">Writing &bull; 2023</p>
+                </article>
 
-    <li class="gallery-item" data-category="branding">
-        <a href="https://www.wcareri.com/portfolio/mosaic-coaching"><img src="../assets/images/portfolio/mosaic-logo-mockup.png" alt="Mosaic Coaching"></a>
-        <div class="label">2022</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/mosaic-coaching">Mosaic Coaching</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/mosaic-coaching" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/mosaic-logo-mockup.png" alt="Mosaic Coaching">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/mosaic-coaching" style="text-decoration: none; color: inherit;">Mosaic Coaching</a>
+                    </h2>
+                    <p class="portfolio-meta">Branding &bull; 2022</p>
+                </article>
 
-    <li class="gallery-item" data-category="writing data-visualization">
-        <a href="https://www.wcareri.com/portfolio/tommy-westphall-universe"><img src="../assets/images/portfolio/tommy-westphall-cover.png" alt="The Visual Evolution of the Tommy Westphall Universe"></a>
-        <div class="label">2022</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/tommy-westphall-universe">The Visual Evolution of the Tommy Westphall Universe</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/tommy-westphall-universe" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/tommy-westphall-cover.png" alt="The Visual Evolution of the Tommy Westphall Universe">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/tommy-westphall-universe" style="text-decoration: none; color: inherit;">The Visual Evolution of the Tommy Westphall Universe</a>
+                    </h2>
+                    <p class="portfolio-meta">Writing, Data Visualization &bull; 2022</p>
+                </article>
 
-    <li class="gallery-item" data-category="writing">
-        <a href="https://www.wcareri.com/portfolio/designing-for-neurodivergent-audiences"><img src="../assets/images/portfolio/designing-for-neurodivergent-cover.png" alt="Designing for Neurodivergent Audiences"></a>
-        <div class="label">2022</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/designing-for-neurodivergent-audiences">Designing for Neurodivergent Audiences</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/designing-for-neurodivergent-audiences" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/designing-for-neurodivergent-cover.png" alt="Designing for Neurodivergent Audiences">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/designing-for-neurodivergent-audiences" style="text-decoration: none; color: inherit;">Designing for Neurodivergent Audiences</a>
+                    </h2>
+                    <p class="portfolio-meta">Writing, Data Visualization &bull; 2022</p>
+                </article>
 
-    <li class="gallery-item" data-category="branding">
-        <a href="https://www.wcareri.com/portfolio/restorative-justice-initiative"><img src="../assets/images/portfolio/restorative-justice-1.png" alt="Restorative Justice Initiative"></a>
-        <div class="label">2022</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/restorative-justice-initiative">Restorative Justice Initiative</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/restorative-justice-initiative" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/restorative-justice-1.png" alt="Restorative Justice Initiative">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/restorative-justice-initiative" style="text-decoration: none; color: inherit;">Restorative Justice Initiative</a>
+                    </h2>
+                    <p class="portfolio-meta">Branding &bull; 2022</p>
+                </article>
 
-    <li class="gallery-item" data-category="branding">
-        <a href="https://www.wcareri.com/portfolio/novah"><img src="../assets/images/portfolio/novah-2.png" alt="Novah"></a>
-        <div class="label">2022</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/novah">Novah</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/novah" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/novah-2.png" alt="Novah">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/novah" style="text-decoration: none; color: inherit;">Novah</a>
+                    </h2>
+                    <p class="portfolio-meta">Branding &bull; 2022</p>
+                </article>
 
-    <li class="gallery-item" data-category="public-relations social-media">
-        <a href="https://www.wcareri.com/portfolio/called-to-serve-cdc"><img src="../assets/images/portfolio/called-to-serve-1.png" alt="Called to Serve CDC"></a>
-        <div class="label">2021</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/called-to-serve-cdc">Called to Serve CDC</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/called-to-serve-cdc" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/called-to-serve-1.png" alt="Called to Serve CDC">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/called-to-serve-cdc" style="text-decoration: none; color: inherit;">Called to Serve CDC</a>
+                    </h2>
+                    <p class="portfolio-meta">Public Relations, Social Media &bull; 2021</p>
+                </article>
 
-    <li class="gallery-item" data-category="branding">
-        <a href="https://www.wcareri.com/portfolio/all-faiths-vaccination-campaign"><img src="../assets/images/portfolio/afvc-cover.png" alt="All Faiths Vaccination Campaign"></a>
-        <div class="label">2021</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/all-faiths-vaccination-campaign">All Faiths Vaccination Campaign</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/all-faiths-vaccination-campaign" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/afvc-cover.png" alt="All Faiths Vaccination Campaign">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/all-faiths-vaccination-campaign" style="text-decoration: none; color: inherit;">All Faiths Vaccination Campaign</a>
+                    </h2>
+                    <p class="portfolio-meta">Public Relations, Branding, Social Media &bull; 2021</p>
+                </article>
 
-    <li class="gallery-item" data-category="public-relations">
-        <a href="https://www.wcareri.com/portfolio/science-history-institute"><img src="../assets/images/portfolio/science-history-2.png" alt="Science History Institute"></a>
-        <div class="label">2021</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/science-history-institute">Science History Institute</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/science-history-institute" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/science-history-2.png" alt="Science History Institute">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/science-history-institute" style="text-decoration: none; color: inherit;">Science History Institute</a>
+                    </h2>
+                    <p class="portfolio-meta">Public Relations &bull; 2021</p>
+                </article>
 
-    <li class="gallery-item" data-category="public-relations social-media writing">
-        <a href="https://www.wcareri.com/portfolio/philadelphia-city-council"><img src="../assets/images/portfolio/phila-council-cover.png" alt="Philadelphia City Council"></a>
-        <div class="label">2021</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/philadelphia-city-council">Philadelphia City Council</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/philadelphia-city-council" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/phila-council-cover.png" alt="Philadelphia City Council">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/philadelphia-city-council" style="text-decoration: none; color: inherit;">Philadelphia City Council</a>
+                    </h2>
+                    <p class="portfolio-meta">Public Relations, Social Media, Writing &bull; 2021</p>
+                </article>
 
-    <li class="gallery-item" data-category="branding ux-design">
-        <a href="https://www.wcareri.com/portfolio/case-the-vote"><img src="../assets/images/portfolio/case-2.png" alt="C.A.S.E. the Vote"></a>
-        <div class="label">2020</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/case-the-vote">C.A.S.E. the Vote</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/case-the-vote" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/case-2.png" alt="C.A.S.E. the Vote">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/case-the-vote" style="text-decoration: none; color: inherit;">C.A.S.E. the Vote</a>
+                    </h2>
+                    <p class="portfolio-meta">Branding, UX Design, Social Media &bull; 2020</p>
+                </article>
 
-    <li class="gallery-item" data-category="branding ux-design">
-        <a href="https://www.wcareri.com/portfolio/fred-app"><img src="../assets/images/portfolio/fred-1.png" alt="F.R.E.D. App"></a>
-        <div class="label">2019</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/fred-app">F.R.E.D. App</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/fred-app" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/fred-1.png" alt="F.R.E.D. App">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/fred-app" style="text-decoration: none; color: inherit;">F.R.E.D. App</a>
+                    </h2>
+                    <p class="portfolio-meta">Branding, UX Design &bull; 2019</p>
+                </article>
 
-    <li class="gallery-item" data-category="social-media">
-        <a href="https://www.wcareri.com/portfolio/nonprofit-courses"><img src="../assets/images/portfolio/npc-2.png" alt="Nonprofit.Courses"></a>
-        <div class="label">2019</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/nonprofit-courses">Nonprofit.Courses</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/nonprofit-courses" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/npc-2.png" alt="Nonprofit.Courses">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/nonprofit-courses" style="text-decoration: none; color: inherit;">Nonprofit.Courses</a>
+                    </h2>
+                    <p class="portfolio-meta">Social Media &bull; 2019</p>
+                </article>
 
-    <li class="gallery-item" data-category="branding">
-        <a href="https://www.wcareri.com/portfolio/flybar"><img src="../assets/images/portfolio/flybar-1.png" alt="Flybar"></a>
-        <div class="label">2018</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/flybar">Flybar</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/flybar" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/flybar-1.png" alt="Flybar">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/flybar" style="text-decoration: none; color: inherit;">Flybar</a>
+                    </h2>
+                    <p class="portfolio-meta">Branding &bull; 2018</p>
+                </article>
 
-    <li class="gallery-item" data-category="social-media">
-        <a href="https://www.wcareri.com/portfolio/ncc-student-life"><img src="../assets/images/portfolio/ncc-2.jpg" alt="NCC Pocono Student Life"></a>
-        <div class="label">2017</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/ncc-student-life">NCC Pocono Student Life</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/ncc-student-life" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/ncc-2.jpg" alt="NCC Pocono Student Life">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/ncc-student-life" style="text-decoration: none; color: inherit;">NCC Pocono Student Life</a>
+                    </h2>
+                    <p class="portfolio-meta">Social Media &bull; 2017</p>
+                </article>
 
-    <li class="gallery-item" data-category="social-media">
-        <a href="https://www.wcareri.com/portfolio/jersey-surf"><img src="../assets/images/portfolio/jersey-surf-5.jpg" alt="Jersey Surf"></a>
-        <div class="label">2017</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/jersey-surf">Jersey Surf</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/jersey-surf" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/jersey-surf-5.jpg" alt="Jersey Surf">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/jersey-surf" style="text-decoration: none; color: inherit;">Jersey Surf</a>
+                    </h2>
+                    <p class="portfolio-meta">Social Media &bull; 2017</p>
+                </article>
 
-    <li class="gallery-item" data-category="public-relations">
-        <a href="https://www.wcareri.com/portfolio/ncc-magazine"><img src="../assets/images/portfolio/ncc-mag-1.png" alt="NCC 50th Anniversary Magazine"></a>
-        <div class="label">2016</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/ncc-magazine">NCC 50th Anniversary Magazine</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/ncc-magazine" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/ncc-mag-1.png" alt="NCC 50th Anniversary Magazine">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/ncc-magazine" style="text-decoration: none; color: inherit;">NCC 50th Anniversary Magazine</a>
+                    </h2>
+                    <p class="portfolio-meta">Research &bull; 2016</p>
+                </article>
 
-    <li class="gallery-item" data-category="social-media">
-        <a href="https://www.wcareri.com/portfolio/micro-marching-league"><img src="../assets/images/portfolio/mml-1.jpg" alt="Micro Marching League"></a>
-        <div class="label">2015</div>
-        <div class="title"> <a href="https://www.wcareri.com/portfolio/micro-marching-league">Micro Marching League</a></div>
-    </li>
+                <article class="portfolio-item">
+                    <a href="https://www.wcareri.com/portfolio/micro-marching-league" class="portfolio-image-link">
+                        <div class="portfolio-image-wrapper">
+                            <img src="https://www.wcareri.com/assets/images/portfolio/mml-1.jpg" alt="Micro Marching League">
+                        </div>
+                    </a>
+                    <h2 class="portfolio-title">
+                        <a href="https://www.wcareri.com/portfolio/micro-marching-league" style="text-decoration: none; color: inherit;">Micro Marching League</a>
+                    </h2>
+                    <p class="portfolio-meta">Social Media &bull; 2015</p>
+                </article>
 
-    </ul>
+            </div>
 
-    <br>
-    <br>
+        </section>
+    </main>
 
-	</section>
-		
-		<hr>
-		<h2>Don't just take my word for it.</h2>
-		<p>Sometimes people say <a href="https://www.wcareri.com/portfolio/testimonials">nice things</a> about me.</p>
-
-
-       
-    </div>
-	
-<script src="../footer.js"></script>
-
-<script src="portfolio.js"></script>
+    <script src="../footer.js"></script>
+    <script src="../topics.js"></script> 
 
 </body>
+
 </html>
